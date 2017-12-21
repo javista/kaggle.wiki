@@ -4,6 +4,7 @@
 
 default : train/audio/{category}/*.wav, test/audio/.wav <br>
 option = .wav (single file) <br>
+* audio file의 경우 16000Hz로 1초, 즉 161 column matrix인 것. <br>
 
 ## Output
 
